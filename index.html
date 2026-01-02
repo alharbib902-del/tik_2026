@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="منصة عقارية متكاملة لتسويق المشاريع العقارية الجديدة - ربط شركات التطوير بالمسوقين والعملاء">
+    <meta name="keywords" content="عقارات, تسويق عقاري, مشاريع عقارية, PropTech">
+    <title>عقاري | منصة التسويق العقاري الذكية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">عقاري</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">الرئيسية</a></li>
+                    <li class="nav__item"><a href="#features" class="nav__link">المميزات</a></li>
+                    <li class="nav__item"><a href="#apps" class="nav__link">التطبيقات</a></li>
+                    <li class="nav__item"><a href="#how-it-works" class="nav__link">كيف يعمل</a></li>
+                    <li class="nav__item"><a href="#stats" class="nav__link">الإحصائيات</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">تواصل معنا</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">✕</div>
+            </div>
+
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="تبديل الوضع">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                </button>
+                <a href="#download" class="btn btn--primary nav__cta">حمّل التطبيق</a>
+                <div class="nav__toggle" id="nav-toggle">☰</div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__bg">
+            <div class="hero__shapes">
+                <div class="shape shape--1"></div>
+                <div class="shape shape--2"></div>
+                <div class="shape shape--3"></div>
+            </div>
+        </div>
+        <div class="container hero__container">
+            <div class="hero__content">
+                <span class="badge badge--primary animate-fade-in">🚀 منصة PropTech الأولى</span>
+                <h1 class="hero__title animate-slide-up">
+                    مستقبل <span class="text-gradient">التسويق العقاري</span> يبدأ من هنا
+                </h1>
+                <p class="hero__description animate-slide-up delay-1">
+                    منصة متكاملة تربط شركات التطوير العقاري بالمسوقين المحترفين والعملاء الباحثين عن منازل أحلامهم.
+                    تقنية ذكية، عمولات شفافة، ونتائج مضمونة.
+                </p>
+                <div class="hero__buttons animate-slide-up delay-2">
+                    <a href="#download" class="btn btn--primary btn--lg">
+                        <span>ابدأ الآن مجاناً</span>
+                        <span class="btn-arrow">←</span>
+                    </a>
+                    <a href="#how-it-works" class="btn btn--outline btn--lg">
+                        <span class="play-icon">▶</span>
+                        <span>شاهد كيف يعمل</span>
+                    </a>
+                </div>
+                <div class="hero__stats animate-fade-in delay-3">
+                    <div class="hero-stat">
+                        <span class="hero-stat__number" data-count="500">0</span>+
+                        <span class="hero-stat__label">شركة تطوير</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat__number" data-count="2500">0</span>+
+                        <span class="hero-stat__label">مسوق نشط</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat__number" data-count="10000">0</span>+
+                        <span class="hero-stat__label">وحدة عقارية</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual animate-float">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-preview">
+                            <div class="app-header">
+                                <span>🏠 عقاري</span>
+                                <span>☰</span>
+                            </div>
+                            <div class="app-content">
+                                <div class="property-card">
+                                    <div class="property-img"></div>
+                                    <div class="property-info">
+                                        <div class="property-title"></div>
+                                        <div class="property-price"></div>
+                                    </div>
+                                </div>
+                                <div class="property-card">
+                                    <div class="property-img"></div>
+                                    <div class="property-info">
+                                        <div class="property-title"></div>
+                                        <div class="property-price"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <a href="#features" class="scroll-indicator">
+                <span>اكتشف المزيد</span>
+                <span class="scroll-arrow">↓</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section" id="features">
+        <div class="container">
+            <div class="section__header">
+                <span class="badge badge--secondary">✨ المميزات</span>
+                <h2 class="section__title">كل ما تحتاجه في <span class="text-gradient">منصة واحدة</span></h2>
+                <p class="section__description">تقنيات متطورة وأدوات ذكية تجعل التسويق العقاري أسهل وأكثر فعالية</p>
+            </div>
+
+            <div class="features__grid">
+                <div class="feature-card feature-card--primary">
+                    <div class="feature-card__icon">
+                        <span>🎯</span>
+                    </div>
+                    <h3 class="feature-card__title">عمولات شفافة</h3>
+                    <p class="feature-card__description">نظام عمولات واضح - 2.5% للمسوق على كل عملية بيع ناجحة مع تتبع
+                        كامل للمدفوعات</p>
+                    <div class="feature-card__highlight">2.5% عمولة مضمونة</div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <span>🔄</span>
+                    </div>
+                    <h3 class="feature-card__title">تحديثات فورية</h3>
+                    <p class="feature-card__description">إشعارات لحظية لجميع التغييرات - عروض جديدة، تحديث الأسعار، حالة
+                        الحجوزات</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <span>🏠</span>
+                    </div>
+                    <h3 class="feature-card__title">جولات افتراضية 360°</h3>
+                    <p class="feature-card__description">استكشف الوحدات العقارية بتقنية الواقع الافتراضي من أي مكان في
+                        العالم</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <span>📊</span>
+                    </div>
+                    <h3 class="feature-card__title">تحليلات ذكية</h3>
+                    <p class="feature-card__description">لوحات تحكم تفاعلية مع إحصائيات دقيقة لمتابعة الأداء واتخاذ
+                        قرارات مدروسة</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <span>💬</span>
+                    </div>
+                    <h3 class="feature-card__title">تواصل مباشر</h3>
+                    <p class="feature-card__description">نظام محادثات متكامل للتواصل السريع بين العملاء والمسوقين بكل
+                        سهولة</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <span>⭐</span>
+                    </div>
+                    <h3 class="feature-card__title">نظام التقييمات</h3>
+                    <p class="feature-card__description">تقييم المسوقين من العملاء لضمان جودة الخدمة وبناء الثقة</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <span>🔗</span>
+                    </div>
+                    <h3 class="feature-card__title">نظام الإحالة</h3>
+                    <p class="feature-card__description">اربح مكافآت عند إحالة أصدقائك - كل إحالة ناجحة تعني مكافأة
+                        مضمونة</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <span>📱</span>
+                    </div>
+                    <h3 class="feature-card__title">تطبيقات متعددة</h3>
+                    <p class="feature-card__description">4 تطبيقات متخصصة - للمطورين، المسوقين، العملاء، والإدارة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apps Section -->
+    <section class="apps section" id="apps">
+        <div class="container">
+            <div class="section__header">
+                <span class="badge badge--secondary">📱 التطبيقات</span>
+                <h2 class="section__title">أربع تطبيقات <span class="text-gradient">متكاملة</span></h2>
+                <p class="section__description">كل طرف في المنظومة له تطبيق مخصص يلبي احتياجاته</p>
+            </div>
+
+            <div class="apps__tabs">
+                <button class="app-tab active" data-app="developer">
+                    <span class="app-tab__icon">🏗️</span>
+                    <span class="app-tab__label">شركات التطوير</span>
+                </button>
+                <button class="app-tab" data-app="marketer">
+                    <span class="app-tab__icon">👨‍💼</span>
+                    <span class="app-tab__label">المسوقين</span>
+                </button>
+                <button class="app-tab" data-app="client">
+                    <span class="app-tab__icon">👤</span>
+                    <span class="app-tab__label">العملاء</span>
+                </button>
+                <button class="app-tab" data-app="admin">
+                    <span class="app-tab__icon">⚙️</span>
+                    <span class="app-tab__label">الإدارة</span>
+                </button>
+            </div>
+
+            <div class="apps__content">
+                <div class="app-panel active" id="app-developer">
+                    <div class="app-panel__info">
+                        <h3 class="app-panel__title">تطبيق شركات التطوير</h3>
+                        <p class="app-panel__description">أدِر مشاريعك العقارية بسهولة تامة - أضف المشاريع، تتبع
+                            المبيعات، وأدِر فريق المسوقين الداخليين والخارجيين.</p>
+                        <ul class="app-panel__features">
+                            <li>✅ إضافة وإدارة المشاريع والوحدات</li>
+                            <li>✅ رفع جولات افتراضية 360°</li>
+                            <li>✅ إدارة المسوقين الداخليين</li>
+                            <li>✅ قبول طلبات المسوقين الخارجيين</li>
+                            <li>✅ تتبع المبيعات والحجوزات</li>
+                            <li>✅ تقارير أداء شاملة</li>
+                            <li>✅ مواد تدريبية للمسوقين</li>
+                        </ul>
+                        <a href="#download" class="btn btn--primary">سجّل شركتك الآن</a>
+                    </div>
+                    <div class="app-panel__visual">
+                        <div class="app-mockup app-mockup--developer">
+                            <div class="mockup-header">
+                                <span>لوحة التحكم</span>
+                            </div>
+                            <div class="mockup-stats">
+                                <div class="stat-box"><span>25</span><small>مشروع</small></div>
+                                <div class="stat-box"><span>150</span><small>وحدة</small></div>
+                                <div class="stat-box"><span>40</span><small>مسوق</small></div>
+                            </div>
+                            <div class="mockup-chart"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="app-panel" id="app-marketer">
+                    <div class="app-panel__info">
+                        <h3 class="app-panel__title">تطبيق المسوقين</h3>
+                        <p class="app-panel__description">سواء كنت مسوقاً داخلياً أو خارجياً، التطبيق يوفر لك كل ما
+                            تحتاجه لتحقيق أعلى المبيعات والعمولات.</p>
+                        <ul class="app-panel__features">
+                            <li>✅ تصفح المشاريع المتاحة للتسويق</li>
+                            <li>✅ إدارة العملاء المحتملين (Leads)</li>
+                            <li>✅ تتبع العمولات والمدفوعات</li>
+                            <li>✅ التقدم للشركات (للمسوق الخارجي)</li>
+                            <li>✅ المواد التدريبية</li>
+                            <li>✅ محادثات مباشرة مع العملاء</li>
+                            <li>✅ عرض تقييماتك ومستوى أدائك</li>
+                        </ul>
+                        <a href="#download" class="btn btn--primary">انضم كمسوق</a>
+                    </div>
+                    <div class="app-panel__visual">
+                        <div class="app-mockup app-mockup--marketer">
+                            <div class="mockup-header">
+                                <span>عمولاتي</span>
+                            </div>
+                            <div class="mockup-balance">
+                                <span>الرصيد المتاح</span>
+                                <strong>45,000 ر.س</strong>
+                            </div>
+                            <div class="mockup-list">
+                                <div class="list-item"><span>عملية بيع #123</span><span class="success">+12,500
+                                        ر.س</span></div>
+                                <div class="list-item"><span>عملية بيع #122</span><span class="success">+8,750
+                                        ر.س</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="app-panel" id="app-client">
+                    <div class="app-panel__info">
+                        <h3 class="app-panel__title">تطبيق العملاء</h3>
+                        <p class="app-panel__description">ابحث عن منزل أحلامك بسهولة - تصفح المشاريع، شاهد الجولات
+                            الافتراضية، وتواصل مع المسوقين.</p>
+                        <ul class="app-panel__features">
+                            <li>✅ تصفح المشاريع العقارية</li>
+                            <li>✅ بحث متقدم (المدينة، السعر، النوع)</li>
+                            <li>✅ جولات افتراضية 360°</li>
+                            <li>✅ مقارنة الوحدات جنباً لجنب</li>
+                            <li>✅ حفظ المفضلة</li>
+                            <li>✅ حجز الوحدات</li>
+                            <li>✅ تقييم المسوقين</li>
+                            <li>✅ نظام إحالة الأصدقاء</li>
+                        </ul>
+                        <a href="#download" class="btn btn--primary">حمّل التطبيق</a>
+                    </div>
+                    <div class="app-panel__visual">
+                        <div class="app-mockup app-mockup--client">
+                            <div class="mockup-header">
+                                <span>🔍 ابحث عن منزلك</span>
+                            </div>
+                            <div class="mockup-search">
+                                <input type="text" placeholder="الرياض..." disabled>
+                            </div>
+                            <div class="mockup-properties">
+                                <div class="property-mini">
+                                    <div class="property-mini__img"></div>
+                                    <div class="property-mini__price">750,000 ر.س</div>
+                                </div>
+                                <div class="property-mini">
+                                    <div class="property-mini__img"></div>
+                                    <div class="property-mini__price">920,000 ر.س</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="app-panel" id="app-admin">
+                    <div class="app-panel__info">
+                        <h3 class="app-panel__title">تطبيق الإدارة</h3>
+                        <p class="app-panel__description">تحكم كامل في المنصة - إدارة الشركات، المسوقين، العمولات، وجميع
+                            إعدادات النظام.</p>
+                        <ul class="app-panel__features">
+                            <li>✅ لوحة تحكم شاملة</li>
+                            <li>✅ إدارة شركات التطوير</li>
+                            <li>✅ إدارة المسوقين</li>
+                            <li>✅ إعدادات العمولات</li>
+                            <li>✅ إدارة صرف العمولات</li>
+                            <li>✅ إرسال الإشعارات</li>
+                            <li>✅ تقارير مالية وإحصائية</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary">تواصل معنا</a>
+                    </div>
+                    <div class="app-panel__visual">
+                        <div class="app-mockup app-mockup--admin">
+                            <div class="mockup-header">
+                                <span>⚙️ لوحة الإدارة</span>
+                            </div>
+                            <div class="mockup-stats">
+                                <div class="stat-box highlight"><span>1.2M</span><small>إجمالي المبيعات</small></div>
+                            </div>
+                            <div class="mockup-grid">
+                                <div class="grid-item">الشركات</div>
+                                <div class="grid-item">المسوقين</div>
+                                <div class="grid-item">العمولات</div>
+                                <div class="grid-item">التقارير</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works section" id="how-it-works">
+        <div class="container">
+            <div class="section__header">
+                <span class="badge badge--secondary">🔄 كيف يعمل</span>
+                <h2 class="section__title">رحلة <span class="text-gradient">بسيطة وسلسة</span></h2>
+                <p class="section__description">من التسجيل إلى البيع في خطوات واضحة</p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step__number">1</div>
+                    <div class="step__content">
+                        <h3 class="step__title">التسجيل</h3>
+                        <p class="step__description">سجّل حسابك في دقائق - شركة تطوير، مسوق، أو عميل</p>
+                    </div>
+                    <div class="step__icon">📝</div>
+                </div>
+
+                <div class="step">
+                    <div class="step__number">2</div>
+                    <div class="step__content">
+                        <h3 class="step__title">أضف أو تصفح</h3>
+                        <p class="step__description">الشركات تضيف مشاريعها، المسوقين والعملاء يتصفحون</p>
+                    </div>
+                    <div class="step__icon">🏠</div>
+                </div>
+
+                <div class="step">
+                    <div class="step__number">3</div>
+                    <div class="step__content">
+                        <h3 class="step__title">التواصل</h3>
+                        <p class="step__description">العميل يتواصل مع المسوق، ويبدأ التفاوض</p>
+                    </div>
+                    <div class="step__icon">💬</div>
+                </div>
+
+                <div class="step">
+                    <div class="step__number">4</div>
+                    <div class="step__content">
+                        <h3 class="step__title">الحجز والشراء</h3>
+                        <p class="step__description">العميل يحجز الوحدة ويُتم عملية الشراء</p>
+                    </div>
+                    <div class="step__icon">🔐</div>
+                </div>
+
+                <div class="step">
+                    <div class="step__number">5</div>
+                    <div class="step__content">
+                        <h3 class="step__title">العمولة</h3>
+                        <p class="step__description">المسوق يحصل على 2.5% من قيمة البيع</p>
+                    </div>
+                    <div class="step__icon">💰</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section" id="stats">
+        <div class="container">
+            <div class="stats__grid">
+                <div class="stat-card">
+                    <div class="stat-card__icon">🏢</div>
+                    <div class="stat-card__number" data-count="500">0</div>
+                    <div class="stat-card__label">شركة تطوير</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__icon">👨‍💼</div>
+                    <div class="stat-card__number" data-count="2500">0</div>
+                    <div class="stat-card__label">مسوق محترف</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__icon">🏠</div>
+                    <div class="stat-card__number" data-count="10000">0</div>
+                    <div class="stat-card__label">وحدة عقارية</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__icon">💰</div>
+                    <div class="stat-card__number" data-count="500">0</div>
+                    <div class="stat-card__label">مليون ر.س مبيعات</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download section" id="download">
+        <div class="container">
+            <div class="download__content">
+                <span class="badge badge--light">📲 حمّل الآن</span>
+                <h2 class="download__title">ابدأ رحلتك العقارية اليوم</h2>
+                <p class="download__description">متوفر على جميع المنصات - iOS, Android, و Web</p>
+                <div class="download__buttons">
+                    <a href="#" class="store-btn">
+                        <span class="store-btn__icon">🍎</span>
+                        <div class="store-btn__text">
+                            <small>حمّل من</small>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="store-btn">
+                        <span class="store-btn__icon">▶️</span>
+                        <div class="store-btn__text">
+                            <small>حمّل من</small>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section__header">
+                <span class="badge badge--secondary">📧 تواصل معنا</span>
+                <h2 class="section__title">نسعد بتواصلك</h2>
+                <p class="section__description">لأي استفسار أو طلب عرض تقديمي</p>
+            </div>
+
+            <div class="contact__grid">
+                <div class="contact__info">
+                    <div class="contact-item">
+                        <span class="contact-item__icon">📧</span>
+                        <div>
+                            <strong>البريد الإلكتروني</strong>
+                            <p>basem902@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-item__icon">📱</span>
+                        <div>
+                            <strong>واتساب</strong>
+                            <p dir="ltr">+966 55 804 8004</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-item__icon">📍</span>
+                        <div>
+                            <strong>الموقع</strong>
+                            <p>الرياض، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact__form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="الاسم الكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="رقم الجوال" dir="ltr">
+                    </div>
+                    <div class="form-group">
+                        <select name="type" required>
+                            <option value="">أنا...</option>
+                            <option value="developer">شركة تطوير عقاري</option>
+                            <option value="marketer">مسوق عقاري</option>
+                            <option value="investor">مستثمر</option>
+                            <option value="other">آخر</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="رسالتك..." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block">أرسل الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <span class="logo-icon">🏠</span>
+                        <span class="logo-text">عقاري</span>
+                    </a>
+                    <p>منصة التسويق العقاري الذكية - نربط شركات التطوير بالمسوقين والعملاء</p>
+                </div>
+
+                <div class="footer__links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#features">المميزات</a></li>
+                        <li><a href="#apps">التطبيقات</a></li>
+                        <li><a href="#how-it-works">كيف يعمل</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4>الشركة</h4>
+                    <ul>
+                        <li><a href="#">عن عقاري</a></li>
+                        <li><a href="#">الشركاء</a></li>
+                        <li><a href="#">الأخبار</a></li>
+                        <li><a href="#">وظائف</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="#">مركز المساعدة</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2026 عقاري. جميع الحقوق محفوظة.</p>
+                <div class="footer__social">
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
